@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a12">
+  <title>블라디세우 · Night-Bat 258</title>
+  <meta name="description" content="박쥐 특수편대의 정찰 대원, 블라디세우의 공개 캐릭터 프로필.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2232%22 cy=%2232%22 r=%2232%22 fill=%22%23090a12%22/><text x=%2232%22 y=%2241%22 text-anchor=%22middle%22 font-size=%2224%22 fill=%22%23baff29%22>258</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="홈으로">
+      <span class="brand-mark">258</span>
+      <span>NIGHT-BAT</span>
+    </a>
+    <nav aria-label="주요 메뉴">
+      <a href="#profile">프로필</a>
+      <a href="#skills">능력</a>
+      <a href="#story">스토리</a>
+    </nav>
+    <span class="status"><i></i> OFF-DUTY</span>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">NIGHT-BAT SPECIAL SQUADRON / 258</p>
+        <h1 id="hero-title">BEULLA<span>DISEU</span></h1>
+        <p class="subname">블라디세우 · 천 리 정찰대원</p>
+        <p class="intro">전장의 세 눈은 화면 하나를 놓치지 않고,<br>비번 날의 발은 선반 위 게임 CD를 향한다.</p>
+        <div class="actions">
+          <a class="button primary" href="#profile">캐릭터 보기 <b>↓</b></a>
+          <button class="button ghost" id="soundToggle" type="button" aria-pressed="false">GAME MODE <b>OFF</b></button>
+        </div>
+      </div>
+
+      <div class="portrait" aria-label="블라디세우 캐릭터 비주얼">
+        <div class="halo"></div>
+        <div class="wing wing-left"></div>
+        <div class="wing wing-right"></div>
+        <div class="tail tail-a"></div>
+        <div class="tail tail-b"></div>
+        <div class="tail tail-c"></div>
+        <div class="character">
+          <div class="head">
+            <div class="ear ear-left"></div>
+            <div class="ear ear-right"></div>
+            <div class="hair"></div>
+            <div class="eye eye-left"></div>
+            <div class="eye eye-right"></div>
+            <div class="eye eye-third"></div>
+            <div class="goggle"></div>
+          </div>
+          <div class="body">
+            <div class="hood"></div>
+            <div class="wrap"></div>
+            <div class="feet">
+              <span class="foot foot-left"></span>
+              <span class="foot foot-right"></span>
+            </div>
+          </div>
+        </div>
+        <div class="console-card">
+          <span>NOW PLAYING</span>
+          <strong>LOADING...</strong>
+          <div class="progress"><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="profile" class="profile-section">
+      <div class="section-heading">
+        <span>01</span>
+        <h2>PROFILE</h2>
+      </div>
+      <div class="profile-grid">
+        <article class="data-card">
+          <p class="card-label">BASIC DATA</p>
+          <dl>
+            <div><dt>NAME</dt><dd>블라디세우</dd></div>
+            <div><dt>ROMAN</dt><dd>BEULLADISEU</dd></div>
+            <div><dt>AGE</dt><dd>25 / 12 look</dd></div>
+            <div><dt>HEIGHT</dt><dd>160 cm</dd></div>
+            <div><dt>WEIGHT</dt><dd>52 kg</dd></div>
+            <div><dt>RACE</dt><dd>Dragon × Gumiho</dd></div>
+            <div><dt>TAILS</dt><dd>09</dd></div>
+          </dl>
+        </article>
+
+        <article class="vision-card">
+          <p class="card-label">TRI-EYE SYSTEM</p>
+          <div class="eyes">
+            <div><i class="blue"></i><span>RIGHT</span><b>NEON BLUE</b></div>
+            <div><i class="coral"></i><span>LEFT</span><b>CORAL RED</b></div>
+            <div><i class="gold"></i><span>THIRD</span><b>WARM GOLD</b></div>
+          </div>
+          <p>세 개의 눈이 화면 프레임과 전장 정보를 동시에 스캔한다.</p>
+        </article>
+
+        <article class="loadout-card">
+          <p class="card-label">FIELD LOADOUT</p>
+          <ul>
+            <li><span>01</span> 전술 후드 망토</li>
+            <li><span>02</span> 황동 고글</li>
+            <li><span>03</span> 허리 총검 단도</li>
+            <li><span>04</span> 발가락 은반지</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+      <div class="section-heading">
+        <span>02</span>
+        <h2>ABILITIES</h2>
+      </div>
+      <div class="skill-grid">
+        <article>
+          <span class="skill-no">A-01</span>
+          <div class="skill-icon">⌘</div>
+          <h3>멀티포트<br>싱크로</h3>
+          <p>수많은 장비와 통신선을 단숨에 분류하여 세팅 시간을 절반으로 줄인다.</p>
+        </article>
+        <article>
+          <span class="skill-no">A-02</span>
+          <div class="skill-icon">◉</div>
+          <h3>트라이-아이<br>퀵스캔</h3>
+          <p>삼안으로 전장과 화면 프레임을 동시에 스캔해 놓치는 정보를 최소화한다.</p>
+        </article>
+        <article>
+          <span class="skill-no">A-03</span>
+          <div class="skill-icon">↗</div>
+          <h3>사일런트<br>활강 총검술</h3>
+          <p>박쥐 날개로 기습 활강하며 허리의 총검 단도로 정밀 제압한다.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="story" class="story-section">
+      <div class="section-heading light">
+        <span>03</span>
+        <h2>CHRISTMAS LOG</h2>
+      </div>
+      <div class="timeline">
+        <article>
+          <time>08:00</time>
+          <h3>택배 두 상자</h3>
+          <p>크리스마스 아침, 스위치와 PS5가 숙소 현관에 도착했다.</p>
+        </article>
+        <article>
+          <time>09:30</time>
+          <h3>HDMI 보스전</h3>
+          <p>지네 다리처럼 꼬인 케이블과의 사투를 시디엘과 함께 공략했다.</p>
+        </article>
+        <article>
+          <time>10:45</time>
+          <h3>첫 로그인</h3>
+          <p>닉네임 <b>beulladiseu</b>를 등록하고 첫 세이브 슬롯을 열었다.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-mark">258</div>
+    <p>BEULLADISEU CHARACTER ARCHIVE</p>
+    <span>© NIGHT-BAT SPECIAL SQUADRON</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
